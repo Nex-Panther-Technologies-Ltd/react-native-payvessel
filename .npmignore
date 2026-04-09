@@ -1,0 +1,35 @@
+# Source files (use compiled lib/ instead)
+src/
+
+# Example app
+example/
+
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+
+# Test files
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Config files
+.eslintrc*
+.prettierrc*
+tsconfig.json
+jest.config.js
+
+# Docs
+docs/
+*.md
+!README.md
+
+# Other
+node_modules/
+coverage/
+.DS_Store
+*.log

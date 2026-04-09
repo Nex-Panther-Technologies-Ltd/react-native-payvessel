@@ -1,0 +1,55 @@
+{
+  "name": "react-native-payvessel",
+  "version": "1.0.0",
+  "description": "React Native SDK for Payvessel Payment Gateway. Supports Bank Transfer and Card payments with WebView checkout.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "source": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "lint": "eslint src/ --ext .ts,.tsx || true",
+    "test": "jest"
+  },
+  "keywords": [
+    "react-native",
+    "payvessel",
+    "payment",
+    "checkout",
+    "payment-gateway",
+    "fintech",
+    "bank-transfer",
+    "card-payment",
+    "nigeria"
+  ],
+  "author": "Nex Panther Technologies Ltd",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nex-Panther-Technologies-Ltd/react-native-payvessel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nex-Panther-Technologies-Ltd/react-native-payvessel/issues"
+  },
+  "homepage": "https://payvessel.com",
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-native": ">=0.60.0",
+    "react-native-webview": ">=11.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.72.0",
+    "eslint": "^8.0.0",
+    "react": "^18.2.0",
+    "react-native": "^0.72.0",
+    "react-native-webview": "^13.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "lib/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
